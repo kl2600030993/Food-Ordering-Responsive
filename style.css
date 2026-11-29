@@ -1,0 +1,297 @@
+
+/* =========================
+   BASIC RESET
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #222;
+}
+
+/* =========================
+   HEADER - FLEXBOX
+========================= */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: white;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: orangered;
+    font-size: 30px;
+}
+
+.navbar {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    color: orangered;
+}
+
+.header-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.header-actions button {
+    padding: 10px 16px;
+    border: none;
+    background-color: orangered;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.header-actions button:hover {
+    background-color: #d84315;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+.hero {
+    background: linear-gradient(135deg, #ffefe5, #fff8f2);
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #666;
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+.explore-btn {
+    display: inline-block;
+    background-color: orangered;
+    color: white;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+}
+
+/* =========================
+   CATEGORIES
+========================= */
+.categories {
+    padding: 40px;
+    text-align: center;
+}
+
+.categories h2 {
+    margin-bottom: 25px;
+}
+
+.category-list {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.category {
+    background-color: #fff4ed;
+    padding: 20px;
+    width: 140px;
+    border-radius: 12px;
+    transition: transform 0.3s;
+}
+
+.category:hover {
+    transform: translateY(-5px);
+}
+
+.category span {
+    font-size: 35px;
+}
+
+.category h3 {
+    margin-top: 10px;
+}
+
+/* =========================
+   RESTAURANTS - CSS GRID
+========================= */
+.restaurants {
+    padding: 40px;
+    background-color: #f8f8f8;
+}
+
+.restaurants h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.section-description {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+/* Mobile-first grid */
+.restaurant-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+/* Restaurant card */
+.restaurant-card {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.restaurant-card:hover {
+    transform: translateY(-5px);
+}
+
+.restaurant-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 18px;
+    container-type: inline-size;
+}
+
+.card-content h3 {
+    margin-bottom: 8px;
+}
+
+.card-content p {
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.details {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Container query */
+@container (max-width: 280px) {
+    .details {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+}
+
+/* =========================
+   TABLET MEDIA QUERY
+========================= */
+@media (min-width: 600px) {
+    .restaurant-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .header {
+        padding: 20px;
+    }
+
+    .restaurants {
+        padding: 25px;
+    }
+
+    .hero h2 {
+        font-size: 42px;
+    }
+}
+
+/* =========================
+   DESKTOP MEDIA QUERY
+========================= */
+@media (min-width: 900px) {
+    .restaurant-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .header {
+        padding: 20px 40px;
+    }
+
+    .restaurants {
+        padding: 40px;
+    }
+}
+
+/* =========================
+   SMALL MOBILE
+========================= */
+@media (max-width: 599px) {
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 15px;
+    }
+
+    .navbar {
+        gap: 15px;
+    }
+
+    .header-actions button {
+        padding: 8px 12px;
+    }
+
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    .categories {
+        padding: 25px 15px;
+    }
+
+    .restaurants {
+        padding: 20px 15px;
+    }
+}
+
+/* =========================
+   FOOTER
+========================= */
+.footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.footer h2 {
+    color: orangered;
+    margin-bottom: 10px;
+}
+
+.footer p {
+    margin: 8px 0;
+    color: #ddd;
+}
